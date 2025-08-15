@@ -1,0 +1,39 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+	<!-- Location of the CustomRibbon file
+
+	Windows: C:
+
+	Mac: /Users/johnbanks/Library/Group Containers/UBF8T346G9.Office/User Content.localized/Add-Ins.localized
+
+	' need to add (control As IRibbonControl) to the SUB() heading e.g Sub DOORS_SetUp(control As IRibbonControl)'
+
+	' *** Macros need to be stored within a MODULE within the CustomRibbon.xlam file. *** -->
+	
+	<ribbon>
+		<tabs> 
+			<tab id="customTab" label="LM Planner" insertAfterMso="Help">
+				<group id="CustGrp1" label="Day Plan" >
+					<button id="customButton1" label="Date" size="large" onAction="day" image="day" />
+					<button id="customButton2" label="Plan" size="large" onAction="plan" image="plan" />
+					<button id="customButton3" label="Comment" size="large" onAction="comment" image="comment" />
+					<button id="customButton4" label="Milestone" size="large" onAction="milestone" image="milestone" />	
+					<button id="customButton5" label="Align" size="large" onAction="align" image="align" />
+					<button id="customButton6" label="Zoom" size="large" onAction="zoom" image="zoom" />
+					<button id="customButton7" label="Export" size="large" onAction="export" image="export" />
+					<button id="customButton8" label="Yellow" size="large" onAction="Yellow" image="yellow" />
+					<button id="customButton9" label="Light Green" size="large" onAction="lightgreen" image="green" />
+					<button id="customButton10" label="Pink" size="large" onAction="Pink" image="pink" />
+					<button id="customButton11" label="Dark Blue" size="large" onAction="DarkBlue" image="blue" />
+					<button id="customButton12" label="Brown" size="large" onAction="Brown" image="brown" />
+					<button id="customButton13" label="Cream" size="large" onAction="Cream" image="cream" />
+					<button id="customButton14" label="Dark Pink" size="large" onAction="DarkPink" image="darkpink" />
+					<button id="customButton15" label="Grey" size="large" onAction="Grey" image="grey" />
+					<button id="customButton16" label="Light Blue" size="large" onAction="lightblue" image="lightblue" />
+					<button id="customButton17" label="Black" size="large" onAction="black" image="black" />
+					<button id="customButton18" label="Delete" size="large" onAction="delete" image="delete" />
+					<button id="customButton19" label="About" size="large" onAction="about" image="about" />
+				</group>
+			</tab>
+		</tabs>
+	</ribbon>
+</customUI>
